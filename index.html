@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Decking Services - Get Your Quote</title>
+    <title>Northern Decking Experts - Get Your Quote</title>
     <style>
         body {
             background: #f2f2f2;
@@ -129,8 +129,8 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1>🏡 Decking Services</h1>
-            <p>Get your personalized quote for premium residential decking solutions</p>
+            <h1>🏡 Northern Decking Experts</h1>
+            <p>Get your personalized quote for residential decking solutions</p>
         </div>
         <div class="progress-bar">
             <div class="progress-fill" id="progressFill"></div>
@@ -152,6 +152,23 @@
                 <label for="address">Project Address</label>
                 <input type="text" id="address" name="address" autocomplete="street-address">
 
+                <label for="propertyType">Type of Property</label>
+                <select id="propertyType" name="propertyType">
+                    <option value="">Select</option>
+                    <option value="single-family">Single-family home</option>
+                    <option value="townhouse">Townhouse</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="bestTime">Best Time to Contact</label>
+                <select id="bestTime" name="bestTime">
+                    <option value="">Select</option>
+                    <option value="morning">Morning</option>
+                    <option value="afternoon">Afternoon</option>
+                    <option value="evening">Evening</option>
+                </select>
+
                 <div class="button-group">
                     <button type="button" id="next1">Next</button>
                 </div>
@@ -167,11 +184,65 @@
                     <option value="other">Other</option>
                 </select>
 
+                <label for="deckBrand">Preferred Deck Material Brand/Color</label>
+                <input type="text" id="deckBrand" name="deckBrand" placeholder="e.g. Trex, TimberTech, color choice">
+
                 <label for="deckSize">Approximate Size (sq ft)</label>
                 <input type="number" id="deckSize" name="deckSize" min="0">
 
+                <label for="deckHeight">Desired Deck Height</label>
+                <select id="deckHeight" name="deckHeight">
+                    <option value="">Select</option>
+                    <option value="ground">Ground Level</option>
+                    <option value="elevated">Elevated</option>
+                    <option value="rooftop">Rooftop</option>
+                    <option value="other">Other</option>
+                </select>
+
                 <label for="features">Additional Features</label>
                 <textarea id="features" name="features" placeholder="e.g. railings, lighting, stairs"></textarea>
+
+                <label for="useCase">Intended Use</label>
+                <input type="text" id="useCase" name="useCase" placeholder="e.g. Entertaining, relaxing, pool surround">
+
+                <label for="maintenance">Maintenance Preferences</label>
+                <select id="maintenance" name="maintenance">
+                    <option value="">Select</option>
+                    <option value="low">Low maintenance</option>
+                    <option value="woodcare">Natural wood care</option>
+                    <option value="unsure">Unsure</option>
+                </select>
+
+                <label for="budget">Estimated Budget</label>
+                <input type="text" id="budget" name="budget" placeholder="e.g. $5,000 - $10,000">
+
+                <label for="currentCondition">Current Condition</label>
+                <select id="currentCondition" name="currentCondition">
+                    <option value="">Select</option>
+                    <option value="no-deck">No existing deck</option>
+                    <option value="old-deck">Old deck (needs removal)</option>
+                    <option value="needs-repair">Deck present (needs repair)</option>
+                </select>
+
+                <label for="permits">Do you need help with permits or HOA approval?</label>
+                <select id="permits" name="permits">
+                    <option value="">Select</option>
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                    <option value="unsure">Unsure</option>
+                </select>
+
+                <label for="access">Access Restrictions</label>
+                <input type="text" id="access" name="access" placeholder="e.g. gated community, pets, parking">
+
+                <label for="referral">How did you hear about us?</label>
+                <select id="referral" name="referral">
+                    <option value="">Select</option>
+                    <option value="referral">Referral</option>
+                    <option value="web">Web search</option>
+                    <option value="social">Social media</option>
+                    <option value="other">Other</option>
+                </select>
 
                 <div class="button-group">
                     <button type="button" id="back2">Back</button>
@@ -180,7 +251,7 @@
             </div>
             <!-- Step 3: Upload Photos & Other Info -->
             <div class="form-step" id="step3">
-                <label for="photos">Upload Photos (optional)</label>
+                <label for="photos">Upload Images of Your Area (optional)</label>
                 <input type="file" id="photos" name="photos" accept="image/*" multiple>
 
                 <label for="timeline">Preferred Timeline</label>
@@ -192,7 +263,7 @@
                     <option value="flexible">Flexible</option>
                 </select>
 
-                <label for="notes">Additional Notes</label>
+                <label for="notes">Additional Comments or Questions</label>
                 <textarea id="notes" name="notes" placeholder="Any other info or questions"></textarea>
 
                 <div class="button-group">
